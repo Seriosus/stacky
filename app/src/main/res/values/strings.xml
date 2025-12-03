@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">stacky</string>
+    <string name="login_username_hint">username</string>
+    <string name="login_password_hint">password</string>
+    <string name="login_button_text"><![CDATA[Login >]]></string>
+    <string name="app_description_two_lines">posts from everyone\nfrom everywhere</string>
+    <string name="app_title">stacky</string>
+    <string name="post_title_placeholder">post title post title post title post title post title post title post title post title</string>
+    <string name="post_timestamp_placeholder">post timestamp post timestamp</string>
+    <string name="post_background_image_description">user post image background</string>
+    <string name="playing_media_placeholder_item">playing media</string>
+    <string name="cool_button_text"><![CDATA[cool >]]></string>
+    <string name="comments_button_text"><![CDATA[comments >]]></string>
+    <string name="a_space">\u00A0</string>
+</resources>

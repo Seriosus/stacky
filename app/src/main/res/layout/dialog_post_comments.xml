@@ -1,0 +1,39 @@
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/dialogMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:clickable="true"
+    android:focusable="true"
+    android:background="@color/black3">
+
+    <LinearLayout
+        android:id="@+id/verticalDragPlaceholder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingVertical="10dp"
+        android:gravity="center"
+        android:elevation="20dp"
+        android:background="@color/vertical_drag_placeholder"
+        android:orientation="vertical">
+
+        <View
+            android:layout_width="70dp"
+            android:layout_height="5dp"
+            android:background="@drawable/pill_drag_handle"/>
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerPostComments"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingTop="30dp"
+        android:paddingBottom="30dp"
+        android:clipToPadding="true"
+        tools:listitem="@layout/dialog_post_recycler_comment_item" />
+
+
+</FrameLayout>

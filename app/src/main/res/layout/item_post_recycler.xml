@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="15dp"
+    app:cardElevation="3dp"
+    android:clipChildren="true"
+    android:clipToPadding="true">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="250dp"
+        android:background="@drawable/bg_card_clipped">
+
+        <ImageView
+            android:id="@+id/imageBackground"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:contentDescription="@string/post_background_image_description"
+            android:scaleType="centerCrop"
+            android:src="@drawable/testbgphoto"/>
+
+        <View
+            android:id="@+id/blackOverlay"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#4E000000" />
+
+        <LinearLayout
+            android:id="@+id/postTextLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom|center"
+            android:layout_marginTop="6dp"
+            android:background="@drawable/bg_bottom_overlay"
+            android:gravity="center_vertical"
+            android:orientation="vertical"
+            android:padding="5sp"
+            android:clipToPadding="true"
+            android:clipChildren="true"
+            android:elevation="4dp">
+
+            <TextView
+                android:id="@+id/postCaption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/kantumruy_pro"
+                android:text="@string/post_title_placeholder"
+                android:textColor="@color/white1"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/postTimestamp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/kantumruy_pro_light"
+                android:singleLine="true"
+                android:layout_gravity="end"
+                android:textColor="@color/white1"
+                android:text="@string/post_timestamp_placeholder"
+                android:textSize="10sp" />
+        </LinearLayout>
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/postUserPhoto"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:layout_marginStart="5dp"
+            android:layout_marginTop="5dp"
+            android:scaleType="centerCrop"
+            app:shapeAppearanceOverlay="@style/AvatarCircular"
+            android:src="@mipmap/ic_default_avatar_photo"/>
+
+
+    </FrameLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,77 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#193330"
+    android:fitsSystemWindows="true">
+
+    <!-- Capa estructurada -->
+    <LinearLayout
+        android:id="@+id/mainContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#00796B"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/appTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/bubblegum_sans"
+            android:text="@string/app_title"
+            android:textAlignment="center"
+            android:textColor="@color/white1"
+            android:textSize="100sp" />
+
+        <TextView
+            android:id="@+id/appShortDescription"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/kantumruy_pro_light"
+            android:text="@string/app_description_two_lines"
+            android:textAlignment="center"
+            android:textColor="#A3BCB3"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/loginUsername"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:fontFamily="@font/kantumruy_pro"
+            android:hint="@string/login_username_hint"
+            android:inputType="text|textAutoComplete|textAutoCorrect"
+            android:singleLine="true"
+            android:textColor="#C4D5CD"
+            android:textColorHighlight="#0F453C"
+            android:textColorHint="#0F453C"
+            android:textSize="25sp" />
+
+        <EditText
+            android:id="@+id/loginPassword"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:fontFamily="@font/kantumruy_pro"
+            android:hint="@string/login_password_hint"
+            android:inputType="text|textPassword"
+            android:password="true"
+            android:singleLine="true"
+            android:textColor="#C4D5CD"
+            android:textColorHighlight="#0F453C"
+            android:textColorHint="#0F453C"
+            android:textSize="25sp" />
+
+        <Button
+            android:id="@+id/loginButton"
+            style="@style/Widget.AppCompat.Button.Borderless"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/kantumruy_pro"
+            android:text="@string/login_button_text"
+            android:textColor="#A3BCB3"
+            android:textSize="20sp" />
+    </LinearLayout>
+</FrameLayout>

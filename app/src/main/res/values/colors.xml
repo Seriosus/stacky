@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="blue1">#024741</color>
+    <color name="blue2">#14897F</color>
+    <color name="white1">#A3BCB3</color>
+    <color name="white2">#C4D5CD</color>
+    <color name="black1">#061B18</color>
+    <color name="black2">#030B0A</color>
+    <color name="black3">#0A2622</color>
+    <color name="loader_white">#C2F4F1</color>
+    <color name="red1">#AD1B1B</color>
+    <color name="cool_button_red_bg">#9E8080</color>
+    <color name="cool_button_blue_bg">#6C8E8B</color>
+    <color name="cool_button_default_bg">#595D5A</color>
+    <color name="cool_button_white">#C4D5CD</color>
+    <color name="cool_button_blue">#1AB4A6</color>
+    <color name="cool_button_red">#D52F2F</color>
+    <color name="video_item_playing">#A2000000</color>
+    <color name="vertical_drag_placeholder">#0D312B</color>
+
+
+
+</resources>

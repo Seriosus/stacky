@@ -1,0 +1,8 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <!-- Color suave que contraste -->
+    <solid android:color="@color/white2"/>
+    <!-- Radio gigante para que quede óvalo -->
+    <corners android:radius="999dp"/>
+    <!-- Un poquito de transparencia, estilo IG -->
+    <size android:height="5dp"/>
+</shape>
